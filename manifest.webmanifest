@@ -1,0 +1,19 @@
+{
+  "name": "Ensaio",
+  "short_name": "Ensaio",
+  "description": "Seu acervo de artigos, palestras e ideias",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5efe3",
+  "theme_color": "#34483e",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
