@@ -1,1 +1,2 @@
 # Ensaio
+Acervo pessoal PWA para artigos e vídeos. Login Supabase compartilhado com Grifo. Dados em ensaio_items (RLS por usuário), destaques em grifo_items. Importação pelo endpoint autenticado ensaio-metadata, que consulta Microlink e YouTube oEmbed; campos ausentes são editáveis. A URL pública é enviada ao provedor de metadados, que possui limites gratuitos. Não coleta transcrições automaticamente. Para publicar: Settings > Pages > Deploy from a branch > main / (root).
